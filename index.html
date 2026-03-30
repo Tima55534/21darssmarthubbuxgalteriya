@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chakana Savdo - Tahlil</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #D2FF28;
+            --tech-green: #D2FF28;
+            --dark-bg: #1a1a1a;
+            --text-white: #ffffff;
+            --text-muted: rgba(255, 255, 255, 0.7);
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-white);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(210, 255, 40, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(210, 255, 40, 0.05) 0%, transparent 40%);
+        }
+
+        @media (min-width: 1024px) {
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                overflow: hidden;
+            }
+
+            .slides-container {
+                width: 960px;
+                height: 1080px;
+                max-height: 95vh;
+                aspect-ratio: 960 / 1080;
+                border: 2px solid rgba(210, 255, 40, 0.3);
+                border-radius: 20px;
+                box-shadow: 0 0 100px rgba(0, 0, 0, 0.8), 0 0 30px rgba(210, 255, 40, 0.1);
+                margin: auto;
+                position: relative;
+                overflow: hidden;
+            }
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: var(--primary-green);
+            margin: 0;
+            padding: 0;
+        }
+
+        .highlight {
+            color: var(--primary-green);
+            font-weight: 800;
+        }
+
+        .glass-box {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-top: 1px solid rgba(210, 255, 40, 0.2);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            width: 100%;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            font-size: 3rem;
+            font-weight: 800;
+            text-align: center;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+
+        .topic-subheader {
+            font-size: 2.2rem;
+            font-weight: 700;
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .calc-step {
+            background: rgba(210, 255, 40, 0.05);
+            border-left: 5px solid var(--primary-green);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            font-size: 1.3rem;
+            line-height: 1.6;
+        }
+
+        .pravotka-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border: 1px solid rgba(210, 255, 40, 0.1);
+        }
+
+        .code-box {
+            font-family: 'Courier New', Courier, monospace;
+            color: var(--primary-green);
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="slides-container">
+        <!-- Slide 1: Intro -->
+        <div class="slide active" id="slide-1">
+            <div class="bg-shape bg-shape-1"></div>
+            <div class="section-header">3-BO'LIM TOVAR OLDI SOTDI OPERATSIYALARI</div>
+            <div class="section-header" style="font-size: 2rem; opacity: 0.8; margin-top: -10px;">21 Dars</div>
+            <h1 class="topic-subheader">Chakana savdo<br>Chakana savdo nima ?<br>Terminal va kassa oparati (Soliq
+                oqibatlari)</h1>
+            <div
+                style="height: 3px; width: 60px; background: var(--primary-green); margin: 25px auto; border-radius: 10px;">
+            </div>
+            <div class="bg-shape bg-shape-2"></div>
+        </div>
+
+        <!-- Slide 2: Chakana savdo nima -->
+        <div class="slide" id="slide-2">
+            <h2>Chakana savdo nima?</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step">
+                    <b>Chakana savdo</b> — bu tovarlarni yakuniy iste’molchilarga (shaxsiy, oilaviy yoki ro‘zg‘orda
+                    foydalanish uchun) dona-dona yoki uncha katta bo‘lmagan miqdorda sotish faoliyatidir.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Asosiy farqi:</strong><br>
+                    Ulgurji savdodan farqli o‘laroq, chakana savdoda tovarlar tijorat maqsadida qayta sotish uchun emas,
+                    balki shaxsiy ehtiyoj uchun olinadi.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">To‘lov usullari:</strong><br>
+                    Naqd pul, bank plastik kartalari (terminal) yoki elektron to‘lov tizimlari (ilova orqali).
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Kassa apparati -->
+        <div class="slide" id="slide-3">
+            <h2>Onlayn-NKM va Virtual kassa apparati</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <p style="text-align: center; font-size: 1.3rem; margin-bottom: 20px;">Chakana savdoda har bir xarid
+                    uchun chek berish majburiydir.</p>
+                <div class="calc-step">
+                    <strong class="highlight">Onlayn-NKM:</strong> Fiskal xotiraga ega bo‘lgan jismoniy qurilma.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Virtual kassa:</strong> Kompyuter yoki telefonga o‘rnatiladigan dasturiy
+                    ta’minot.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">QR-kodli chek:</strong> Har bir chekda majburiy tartibda fiskal belgi va
+                    QR-kod bo‘lishi shart.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Soliq bilan bog‘liqligi:</strong> Barcha savdo ma’lumotlari real vaqt
+                    rejimida soliq organlariga uzatiladi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Qonun va Jarima -->
+        <div class="slide" id="slide-4">
+            <h2>Qonunchilik va Javobgarlik</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step">
+                    <strong class="highlight">221-moddaga asosan:</strong><br>
+                    QR kodli fiksal modulga ega chek chiqarish majburiydir.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">224-moddaga asosan:</strong><br>
+                    Kassa chekini bermaslik yoki to'liq summani ko'rsatmaslik bo'yicha <span class="highlight">20 %
+                        jarima</span>.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Inkasatsiya -->
+        <div class="slide" id="slide-5">
+            <h2>Inkasatsiya</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step">
+                    <strong class="highlight">Inkasatsiya —</strong> bu xo‘jalik yurituvchi sub’ektlarning (do‘konlar,
+                    dorixonalar, shoxobchalar) naqd pul tushumlarini yig‘ish, ularni bank kassalariga yetkazib berish va
+                    hisobvaraqlariga kirim qilish jarayonidir.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Muhimligi:</strong><br>
+                    Chakana savdoda inkasatsiya jarayoni nafaqat xavfsizlik, balki soliq va bank nazorati nuqtai
+                    nazaridan ham juda muhim hisoblanadi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Bank terminallari -->
+        <div class="slide" id="slide-6">
+            <h2>Bank terminallaridan foydalanish tartibi</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step">
+                    <strong class="highlight">Majburiyat:</strong><br>
+                    Chakana savdo ob’ektlari mijozlarga plastik kartalar orqali to‘lov qilish imkoniyatini yaratishi
+                    shart.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">O‘zaro bog‘liqlik:</strong><br>
+                    Terminal orqali amalga oshirilgan to‘lov uchun ham kassa apparatidan (NKM) chek chiqarish shart.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Inkassatsiya:</strong><br>
+                    Terminaldan tushgan mablag‘lar avtomatik ravishda korxonaning hisob raqamiga tushadi va bu tushum
+                    soliq bazasiga kiritiladi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Samarali faoliyat -->
+        <div class="slide" id="slide-7">
+            <h2>Samarali va qonuniy faoliyat yuritish</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step">
+                    <strong class="highlight">MXIK (IKM) kodlari:</strong><br>
+                    Har bir mahsulot chekda to‘g‘ri tasniflash kodi bilan aks etishi kerak.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">X-hisobot (Oraliq hisobot):</strong><br>
+                    Bu hisobot ish kuni davomida istalgan vaqtda kassa apparatidan olinishi mumkin bo‘lgan ma’lumotnoma
+                    hisoblanadi.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Z-hisobot (Yakuniy hisobot):</strong><br>
+                    Bu ish kuni (yoki smena) yakunida olinadigan moliyaviy hisobot bo‘lib, u juda muhim huquqiy va soliq
+                    oqibatlariga ega.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Darsdan olingan natijalar -->
+        <div class="slide" id="slide-8">
+            <h2>📊 Darsdan olingan natijalar</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step">
+                    <strong class="highlight">1. Savdo turlari farqi:</strong><br>
+                    Chakana savdoning asosiy farqi u shaxsiy yoki ro'zg'or ehtiyoji uchun qaratilganligidir.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">2. Kassa apparati va Cheklar:</strong><br>
+                    Har bir xarid uchun QR-kodli va fiskal belgili chek chiqarish majburiyligini va uni bajarmaslik 20%
+                    jarimaga olib kelishini bilib oldik.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">3. Inkasatsiya va Terminal:</strong><br>
+                    Naqd tushumlarni bankka topshirish (inkasatsiya) muhimligi va terminal to'lovlariga ham chek
+                    chiqarish shartligini tushundik.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">4. Kassa hisobotlari:</strong><br>
+                    Kassa apparatidan olinadigan X-hisobot (oraliq) va Z-hisobot (yakuniy, soliq oqibatiga ega) haqida
+                    ma'lumotga ega bo'ldik.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Yakun -->
+        <div class="slide" id="slide-9">
+            <div class="bg-shape bg-shape-1" style="animation: pulse 3s infinite;"></div>
+            <div class="bg-shape bg-shape-2" style="animation: pulse 3s infinite reverse;"></div>
+            <h1 style="text-align: center; line-height: 1.2;">
+                O'SISHDAN<br>
+                <span
+                    style="color: var(--primary-green); -webkit-text-fill-color: var(--primary-green);">TO'XTAMANG!</span>
+                🚀
+            </h1>
+            <p style="font-size: 1.2rem; color: var(--primary-green); margin-top: 20px; opacity: 0.6;">DARS TUGADI</p>
+            <canvas id="fireworks"
+                style="position: absolute; top:0; left:0; width:100%; height:100%; z-index:-1; pointer-events:none;"></canvas>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="controls">
+        <div class="control-btn" onclick="prevSlide()">❮</div>
+        <div class="control-btn" onclick="nextSlide()">❯</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
